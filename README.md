@@ -23,9 +23,9 @@ I was tasked by the SUG (Student Union Government) of my School (AAU) to create 
 Node Js, Next js, Figma 
 
 #### My Responsibilities
-- [-] UI/UX Design
-- [-] Frontend development
-- [-] Backend Development
+- [x] UI/UX Design
+- [x] Frontend development
+- [x] Backend Development
 
 ### Live Website
 [](https://www.sugaauekpoma.com)
@@ -52,9 +52,9 @@ The website is still being used today by the school for Dinner Awards, one of th
 Node Js, Next js, Figma 
 
 #### My Responsibilities
-- [-] UI/UX Design
-- [-] Frontend development
-- [-] Backend Development
+- [x] UI/UX Design
+- [x] Frontend development
+- [x] Backend Development
 
 ### Live website
 [](https://www.sugaauekpoma.com/awards)
@@ -78,9 +78,9 @@ Create a website for Dublos Shoprite & Pharmarcy Ekpoma, the biggest supermarket
 Node Js, Next js, Elastic Search, Figma 
 
 #### My Responsibilities
-- [-] UI/UX Design
-- [-] Frontend development
-- [-] Backend Development
+- [x] UI/UX Design
+- [x] Frontend development
+- [x] Backend Development
 
 [Live Website](https://www.dublosshoprite.com)
 
@@ -104,9 +104,9 @@ Create a website for Greenfield, a startup Real estate & Construction company wh
 Node Js, Next js, Figma 
 
 #### My Responsibilities
-- [-] UI/UX Design
-- [-] Frontend development
-- [-] Backend Development
+- [x] UI/UX Design
+- [x] Frontend development
+- [x] Backend Development
 
 ### Status
 This site is still under development and it's currently filled with dummy/fake data and data fillers
@@ -136,9 +136,9 @@ The website was successfully developed in a week and was used by all attendees w
 Node Js, React, Figma
 
 #### My Responsibilities
-- [-] UI/UX Design
-- [-] Frontend development
-- [-] Backend Development
+- [x] UI/UX Design
+- [x] Frontend development
+- [x] Backend Development
 
-### Status
+#### Status
 This site is no longer online. It was only intended to be used 2025
