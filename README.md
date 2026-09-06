@@ -1,11 +1,24 @@
 
 # Welcome
 
-My name is Dynasty Aigbomian, a passionate Web developer from Edo state, Nigeria. This page is used to highlight my web dev portfolio
+My name is Dynasty Aigbomian, a passionate Fullstack Web developer from Edo state, Nigeria. This page is used to highlight my web dev portfolio
 
 ### Contact me
 - dynasty.dev.official@gmail.com
 - +234 7065436614
+
+### My Skills
+- Nodejs
+- Postgres & Mongodb
+- Nextjs
+- React
+- Html & CSS
+- Responsive Design
+- UI/UX Design & Figma
+
+
+# RECENT PROJECTS
+-- Below is a list of projects i've worked on recently
 
 # 1. SUG AAU
 https://www.sugaauekpoma.com
