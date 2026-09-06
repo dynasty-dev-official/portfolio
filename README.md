@@ -15,8 +15,18 @@ I was tasked by the SUG (Student Union Government) of my School (AAU) to create 
 * A blog like system where the SUG can upload the achievements of the SUG or individual leaders when available.
 * A voting system where students can vote online for their favorite nominee during AAU Dinner Awards
 * An admin panel to control all contents on the platform
+
+
+#### Technologies used
+Node Js, Next js, Figma 
+
+#### My Responsibilities
+- [-] UI/UX Design
+- [-] Frontend development
+- [-] Backend Development
+
 ### Live Website
-https://www.sugaauekpoma.com
+[](https://www.sugaauekpoma.com)
 
 # 2. AAU Dinner Awards Voting Platform
 
@@ -34,11 +44,75 @@ Each award has it's **price per vote** and a student can select how many votes t
 
 ### Result
 The website is still being used today by the school for Dinner Awards, one of the awards gathered more than 15,000 votes.
+
+
+#### Technologies used
+Node Js, Next js, Figma 
+
+#### My Responsibilities
+- [-] UI/UX Design
+- [-] Frontend development
+- [-] Backend Development
+
 ### Live website
-https://www.sugaauekpoma.com/awards
+[](https://www.sugaauekpoma.com/awards)
 
 
-# 3. NMS Conference (National Mathematics Society)
+# 3. Dublos Shoprite & Pharmarcy Website
+https://www.dublosshoprite.com
+
+### Breif
+Create a website for Dublos Shoprite & Pharmarcy Ekpoma, the biggest supermarket in Ekpoma Edo State. The site must cover all their sections (The mall, fastfoods, pharmacy and jewelry). 
+
+### Features
+* A catalog section/page where visitors can browse through their mall's catalog (over 16,000 products). The catalog should only contain the name of products, and not their images or price.
+* A section/page for their pharmacy
+* A section/page for their Jewelry store
+* A page for their fast foods. Visitors should be able to browse through their fast foods' menu and each menu item should contain the name, price and image.
+* Visitors should be able to get the contact information of the company in order to reach out to them.
+* An admin panel to view, create, update and delete products
+
+#### Technologies used
+Node Js, Next js, Elastic Search, Figma 
+
+#### My Responsibilities
+- [-] UI/UX Design
+- [-] Frontend development
+- [-] Backend Development
+
+[Live Website](https://www.dublosshoprite.com)
+
+
+# 4. Greenfield Real Estate & Construction Website
+https://www.greenfieldrealproperties.com
+
+### Breif
+Create a website for Greenfield, a startup Real estate & Construction company where visitors can browse through properties, contact and consult with Greenfield, become agents & more. 
+
+### Features
+* A modern landing page showcasing the strengths and values of the company
+* Visitors should be able to browse through all their properties, agents, blogs, and projects
+* Visitors should be able to register as agents.
+* Visitors should be able to easily contact agents for each property, in order to buy, sell, rent, learn more etc 
+* Visitors should be able to access a form where they can book a consultation/quote with Greenfield
+* An admin panel where admins can verify agents, view and manage properties, projects, agents, blogs, consultation requests etc, 
+* User's who registered as agents should be able to access this admin panel to manage their own properties and accounts.
+
+#### Technologies used
+Node Js, Next js, Figma 
+
+#### My Responsibilities
+- [-] UI/UX Design
+- [-] Frontend development
+- [-] Backend Development
+
+### Status
+This site is still under development and it's currently filled with dummy/fake data and data fillers
+
+[Live Website](https://www.greenfieldrealproperties.com)
+
+
+# 5. NMS Conference (National Mathematics Society)
 The National Mathematics Society (NMS) In Nigeria were about to hold their 42nd yearly conference and it was to be hosted in our school. For the conference, members/attendees usually needs to register before they can attened and the usual way of registering use to be a manual process on a social media like Whatsapp chat, but my school wanted to take a different approach by using a website for registration to make the process more seamless. They gave the project to someone else initially, spent a lot of money and got disappointed by the developer *(I don't know the full story)* before coming to me, which now made the school to be on a tight budget and out of time. This project specifically had some unique constraints:
 * Some people have already started registering for the conference on Whatsapp, they would also need to be able to migrate their registration to the site.
 * I only had a week to complete the project.
@@ -60,43 +134,9 @@ The website was successfully developed in a week and was used by all attendees w
 Node Js, React, Figma
 
 #### My Responsibilities
-- [ ] UI/UX Design
-- [ ] Frontend development
-- [ ] Backend Development
+- [-] UI/UX Design
+- [-] Frontend development
+- [-] Backend Development
 
-### 4. Kofa Cafe (Advanced CGPA Calculator)
-https://kofa.cafe
-
-This was a personal project also made for my school
-Most students in our university do not know their CGPA and they don't bother to find out because of the tideous manual process involved.
-We have a student portal, where students can manage and view their school details, pay school fees and more, including view their results but you can't actually track your performance progress or even just see your CGPA.
-So i made a CGPA calculator that removes all the hundrends of manual steps and made it a single step. All a student has to do now is login to my app with their portal login details and my app would fetch your grades and calculate your CGPA.
-
-#### Technologies used
-Node Js, React, Figma
-
-#### My Responsibilities
-- [ ] UI/UX Design - I took on the chanlange of designing the UI and i took it very seriously the whole point of the website is to be a hundred times easier than the existing methods, and also convery alot of Grades information in a very intuitive way. And that is mostly dependent on the UI/UX
-- [ ] Frontend development
-- [ ] Backend Development - The website was designed for speed especially during high traffic (after exams, or when results are released), in this case programming language used isn't all that matters, but software achitechture, i had to use mature caching, be smart about loops for calculation login and more to improve the speed of the server. 
-
-### Result
-The app solved such a major painpoint in the life of students that in just 5 hours the app was used by over 13,000 students, and it is now the way virtually all students in AAU check their CGPA
-
-### Live Website
-https://kofa.cafe
-
-*(Please note this website requires a student's login details, so only students can login. If you are a student of AAU just enter your Student Id and password)*
-
-*Also if your're opening this site on desktop, please note that a separate desktop version was not developed (it was designed on figma though but not developed) because nobody usually opens the site on desktop. But nevertheless the site is still very usable on desktop.*
-
-# 5. Ahava NGO
-https://foundation.samnasahava.com/
-### Brief
-Create a website for a Non Government Organization that help people raise funds for their fundraisers.
-Features
-* Users should be able to sign in, create & manage fundraisers and view their statuses and progress
-* Admins (site owners) can review, manage, and control uploaded fundraisers by users
-* Website visitors should easily be able to donate to fundraisers without needing an account
-### Live Website
-https://foundation.samnasahava.com/
+### Status
+This site is no longer online. It was only intended to be used 2025
