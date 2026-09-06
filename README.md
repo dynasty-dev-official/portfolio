@@ -1,9 +1,11 @@
 
 # Welcome
 
-My name is Dynasty Aigbomian, from Edo state, Nigeria
-I'm a student of AAU Ekpoma and I'm very passionate about programming.
-This page is used to highlight my web dev portfolio
+My name is Dynasty Aigbomian, a passionate Web developer from Edo state, Nigeria. This page is used to highlight my web dev portfolio
+
+### Contact me
+- dynasty.dev.official@gmail.com
+- +234 7065436614
 
 # 1. SUG AAU
 https://www.sugaauekpoma.com
